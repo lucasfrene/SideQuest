@@ -1,0 +1,295 @@
+export default function SideQuestLandingPage() {
+  return (
+    <div className="min-h-screen bg-[linear-gradient(180deg,#f8fbff_0%,#eef5ff_30%,#f8f6ff_65%,#ffffff_100%)] text-slate-900">
+      <header className="sticky top-0 z-30 border-b border-slate-200/70 bg-white/75 backdrop-blur-xl">
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8">
+          <div className="flex items-center gap-3">
+            <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[linear-gradient(135deg,#2563eb,#7c3aed)] text-lg font-bold text-white shadow-lg shadow-blue-200/60">
+              S
+            </div>
+            <div>
+              <p className="text-sm font-semibold tracking-[0.25em] text-slate-700">SIDEQUEST</p>
+              <p className="text-xs text-slate-500">Safe neighborhood jobs for teens</p>
+            </div>
+          </div>
+          <nav className="hidden items-center gap-8 text-sm text-slate-600 md:flex">
+            <a href="#how-it-works" className="transition hover:text-slate-900">How it works</a>
+            <a href="#safety" className="transition hover:text-slate-900">Safety</a>
+            <a href="#validation" className="transition hover:text-slate-900">Validation</a>
+            <a href="#waitlist" className="transition hover:text-slate-900">Join waitlist</a>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section className="relative overflow-hidden">
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(37,99,235,0.18),transparent_32%),radial-gradient(circle_at_85%_15%,rgba(124,58,237,0.16),transparent_22%),radial-gradient(circle_at_65%_60%,rgba(16,185,129,0.12),transparent_20%)]" />
+          <div className="absolute inset-x-0 top-0 h-24 bg-[linear-gradient(180deg,rgba(255,255,255,0.75),transparent)]" />
+          <div className="mx-auto grid max-w-7xl gap-14 px-6 py-20 lg:grid-cols-2 lg:px-8 lg:py-28">
+            <div className="relative z-10">
+              <div className="mb-6 inline-flex items-center rounded-full border border-blue-200 bg-white/80 px-4 py-2 text-sm text-slate-600 shadow-sm">
+                Now live in select neighborhoods • Trusted by local families
+              </div>
+              <h1 className="max-w-2xl text-5xl font-semibold leading-tight tracking-tight text-slate-950 sm:text-6xl">
+                Local jobs for teens. Trusted help for families.
+              </h1>
+              <p className="mt-6 max-w-xl text-lg leading-8 text-slate-600">
+                SideQuest connects families with responsible local teens for everyday help like yard work, pet care, tutoring, moving help, and household tasks — all with built-in trust, structure, and oversight.
+              </p>
+              <div className="mt-8 flex flex-col gap-4 sm:flex-row">
+                <a
+                  href="#waitlist"
+                  className="rounded-2xl bg-[linear-gradient(135deg,#2563eb,#7c3aed)] px-6 py-4 text-center text-sm font-semibold text-white shadow-xl shadow-blue-200/60 transition hover:scale-[1.01]"
+                >
+                  Get started
+                </a>
+                <a
+                  href="#validation"
+                  className="rounded-2xl border border-slate-200 bg-white/80 px-6 py-4 text-center text-sm font-semibold text-slate-800 shadow-sm transition hover:bg-white"
+                >
+                  Browse jobs
+                </a>
+              </div>
+              <div className="mt-10 grid max-w-xl grid-cols-3 gap-4 text-sm">
+                <div className="rounded-3xl border border-blue-100 bg-white/80 p-4 shadow-md shadow-slate-100">
+                  <p className="text-2xl font-semibold text-slate-950">13–19</p>
+                  <p className="mt-1 text-slate-500">Teen workers on platform</p>
+                </div>
+                <div className="rounded-3xl border border-emerald-100 bg-white/80 p-4 shadow-md shadow-slate-100">
+                  <p className="text-2xl font-semibold text-slate-950">GPS</p>
+                  <p className="mt-1 text-slate-500">Safe job check-ins</p>
+                </div>
+                <div className="rounded-3xl border border-violet-100 bg-white/80 p-4 shadow-md shadow-slate-100">
+                  <p className="text-2xl font-semibold text-slate-950">Local</p>
+                  <p className="mt-1 text-slate-500">Local service areas</p>
+                </div>
+              </div>
+            </div>
+
+            <div className="relative z-10">
+              <div className="mx-auto max-w-xl rounded-[2rem] border border-white/80 bg-white/65 p-4 shadow-2xl shadow-blue-100/60 backdrop-blur-xl">
+                <div className="rounded-[1.75rem] border border-slate-200/70 bg-[linear-gradient(180deg,#ffffff_0%,#f8fbff_100%)] p-5">
+                  <div className="mb-5 flex items-center justify-between">
+                    <div>
+                      <p className="text-sm text-slate-500">Live platform</p>
+                      <p className="text-lg font-semibold text-slate-950">Find help near you</p>
+                    </div>
+                    <div className="rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-medium text-emerald-700">
+                      Available today
+                    </div>
+                  </div>
+                  <div className="space-y-4">
+                    <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
+                      <div className="flex items-start justify-between gap-4">
+                        <div>
+                          <p className="font-medium text-slate-900">After-school tutoring</p>
+                          <p className="mt-1 text-sm text-slate-500">1 hour • Today • 0.8 miles away</p>
+                        </div>
+                        <p className="text-sm font-semibold text-slate-900">$30/hr</p>
+                      </div>
+                    </div>
+                    <div className="grid gap-4 sm:grid-cols-2">
+                      <div className="rounded-2xl border border-blue-100 bg-blue-50/70 p-4">
+                        <p className="text-sm text-slate-500">Top-rated teen helper</p>
+                        <p className="mt-3 text-xl font-semibold text-slate-950">Sofia R.</p>
+                        <p className="mt-1 text-sm text-slate-600">4.9 rating • Verified • 2 miles away</p>
+                      </div>
+                      <div className="rounded-2xl border border-emerald-100 bg-emerald-50/70 p-4">
+                        <p className="text-sm text-slate-500">Fast booking</p>
+                        <p className="mt-3 text-xl font-semibold text-slate-950">Book in minutes</p>
+                        <p className="mt-1 text-sm text-slate-600">Message, schedule, and confirm directly</p>
+                      </div>
+                    </div>
+                    <div className="rounded-2xl border border-violet-100 bg-[linear-gradient(135deg,#eef2ff,#f5f3ff)] p-5">
+                      <p className="text-sm text-slate-500">Why families choose SideQuest</p>
+                      <ul className="mt-4 space-y-3 text-sm text-slate-700">
+                        <li>• Local teens available for real neighborhood needs</li>
+                        <li>• Simple booking for affordable everyday help</li>
+                        <li>• Safety features designed for teens and families</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="border-y border-slate-200/70 bg-white/60 backdrop-blur">
+          <div className="mx-auto grid max-w-7xl gap-6 px-6 py-8 text-sm text-slate-600 md:grid-cols-4 lg:px-8">
+            <div>
+              <p className="font-semibold text-slate-900">Built for families</p>
+              <p className="mt-1">A more trusted experience than general gig apps.</p>
+            </div>
+            <div>
+              <p className="font-semibold text-slate-900">Designed for teens</p>
+              <p className="mt-1">Flexible income and resume-building opportunities.</p>
+            </div>
+            <div>
+              <p className="font-semibold text-slate-900">Neighborhood-first</p>
+              <p className="mt-1">Short-distance local jobs with easier coordination.</p>
+            </div>
+            <div>
+              <p className="font-semibold text-slate-900">Built for everyday use</p>
+              <p className="mt-1">A real platform for trusted local hiring and teen earning.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="how-it-works" className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
+          <div className="max-w-2xl">
+            <p className="text-sm font-semibold uppercase tracking-[0.25em] text-blue-600">How it works</p>
+            <h2 className="mt-4 text-3xl font-semibold tracking-tight text-slate-950 sm:text-4xl">A better way to hire local help and create early earning opportunities.</h2>
+          </div>
+          <div className="mt-12 grid gap-6 md:grid-cols-3">
+            {[
+              {
+                step: '01',
+                title: 'Families book local help',
+                text: 'Browse trusted teen helpers for tutoring, yard work, pet care, moving help, car washing, and other household tasks.',
+                tone: 'border-blue-100 bg-blue-50/70'
+              },
+              {
+                step: '02',
+                title: 'Teens find flexible work',
+                text: 'Teen workers create profiles, set availability, and accept nearby jobs that fit their schedule and skills.',
+                tone: 'border-violet-100 bg-violet-50/70'
+              },
+              {
+                step: '03',
+                title: 'Everyone stays informed',
+                text: 'Messaging, scheduling, verified profiles, and check-ins help parents and teens stay aligned from booking to completion.',
+                tone: 'border-emerald-100 bg-emerald-50/70'
+              }
+            ].map((item) => (
+              <div key={item.step} className={`rounded-[2rem] border p-6 shadow-md shadow-slate-100 ${item.tone}`}>
+                <p className="text-sm font-semibold text-slate-500">{item.step}</p>
+                <h3 className="mt-4 text-xl font-semibold text-slate-950">{item.title}</h3>
+                <p className="mt-3 leading-7 text-slate-600">{item.text}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section id="safety" className="mx-auto max-w-7xl px-6 pb-20 lg:px-8">
+          <div className="grid gap-8 lg:grid-cols-[1.1fr_0.9fr]">
+            <div className="rounded-[2rem] border border-slate-200 bg-white/75 p-8 shadow-xl shadow-slate-100">
+              <p className="text-sm font-semibold uppercase tracking-[0.25em] text-violet-600">Trust & safety</p>
+              <h2 className="mt-4 text-3xl font-semibold tracking-tight text-slate-950">Built to feel reliable for families and practical for teens.</h2>
+              <div className="mt-8 grid gap-4 sm:grid-cols-2">
+                {[
+                  ['Parental oversight', 'Parent visibility and involvement help keep every booking clear and accountable.', 'bg-blue-50 border-blue-100'],
+                  ['Verified local profiles', 'Verified profiles and local matching make it easier to hire with confidence.', 'bg-violet-50 border-violet-100'],
+                  ['GPS check-in tools', 'Structured check-ins help families know when jobs begin and end.', 'bg-emerald-50 border-emerald-100'],
+                  ['Teen-focused experience', 'A teen-first experience built around transportation, availability, and age-specific needs.', 'bg-amber-50 border-amber-100']
+                ].map(([title, text, tone]) => (
+                  <div key={title} className={`rounded-2xl border p-5 ${tone}`}>
+                    <h3 className="font-semibold text-slate-900">{title}</h3>
+                    <p className="mt-2 text-sm leading-7 text-slate-600">{text}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+            <div className="rounded-[2rem] border border-slate-200 bg-[linear-gradient(180deg,#ffffff_0%,#f8fbff_100%)] p-8 shadow-xl shadow-slate-100">
+              <p className="text-sm font-semibold uppercase tracking-[0.25em] text-emerald-600">Popular services</p>
+              <div className="mt-6 space-y-4">
+                {['Yard work', 'Pet care', 'Moving help', 'Tutoring', 'Car washing', 'Basic household help'].map((job, index) => {
+                  const tones = [
+                    'border-blue-100 bg-blue-50/70',
+                    'border-violet-100 bg-violet-50/70',
+                    'border-emerald-100 bg-emerald-50/70',
+                    'border-amber-100 bg-amber-50/70',
+                    'border-rose-100 bg-rose-50/70',
+                    'border-cyan-100 bg-cyan-50/70'
+                  ];
+                  return (
+                    <div key={job} className={`flex items-center justify-between rounded-2xl border px-4 py-4 ${tones[index]}`}>
+                      <span className="font-medium text-slate-900">{job}</span>
+                      <span className="text-sm text-slate-500">Available in many areas</span>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="validation" className="border-y border-slate-200 bg-[linear-gradient(180deg,rgba(239,246,255,0.75),rgba(245,243,255,0.8))]">
+          <div className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
+            <div className="max-w-2xl">
+              <p className="text-sm font-semibold uppercase tracking-[0.25em] text-blue-600">Why SideQuest works</p>
+              <h2 className="mt-4 text-3xl font-semibold tracking-tight text-slate-950 sm:text-4xl">Made for real neighborhood demand.</h2>
+              <p className="mt-4 leading-8 text-slate-600">
+                SideQuest gives families an easier way to find affordable local help while giving teens a structured way to earn money, build responsibility, and gain experience close to home.
+              </p>
+            </div>
+            <div className="mt-12 grid gap-6 lg:grid-cols-3">
+              <div className="rounded-[2rem] border border-blue-100 bg-white p-6 shadow-lg shadow-blue-100/50">
+                <h3 className="text-xl font-semibold text-slate-950">For families</h3>
+                <p className="mt-3 text-sm leading-7 text-slate-600">
+                  Book trusted local help for tutoring, chores, pet care, moving help, and more — without relying on expensive traditional services.
+                </p>
+              </div>
+              <div className="rounded-[2rem] border border-violet-100 bg-white p-6 shadow-lg shadow-violet-100/50">
+                <h3 className="text-xl font-semibold text-slate-950">For teens</h3>
+                <p className="mt-3 text-sm leading-7 text-slate-600">
+                  Create a profile, find nearby opportunities, build work experience, and earn flexible income around school, sports, and activities.
+                </p>
+              </div>
+              <div className="rounded-[2rem] border border-emerald-100 bg-white p-6 shadow-lg shadow-emerald-100/50">
+                <h3 className="text-xl font-semibold text-slate-950">Why it stands out</h3>
+                <p className="mt-3 text-sm leading-7 text-slate-600">
+                  SideQuest is designed specifically for teen work, combining local matching, trust features, and a simpler booking experience for families.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="waitlist" className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
+          <div className="grid gap-8 lg:grid-cols-[0.95fr_1.05fr]">
+            <div>
+              <p className="text-sm font-semibold uppercase tracking-[0.25em] text-violet-600">Get started with SideQuest</p>
+              <h2 className="mt-4 text-3xl font-semibold tracking-tight text-slate-950 sm:text-4xl">Find help or start earning today.</h2>
+              <p className="mt-4 max-w-xl leading-8 text-slate-600">
+                Whether you are a parent looking for help at home or a teen ready to earn money locally, SideQuest makes it easier to get started.
+              </p>
+            </div>
+            <div className="rounded-[2rem] border border-slate-200 bg-white/85 p-6 shadow-2xl shadow-slate-100 sm:p-8">
+              <div className="grid gap-4 sm:grid-cols-2">
+                <button className="rounded-2xl bg-[linear-gradient(135deg,#2563eb,#7c3aed)] px-4 py-4 text-sm font-semibold text-white shadow-lg shadow-blue-100/60">Find Local Help</button>
+                <button className="rounded-2xl border border-slate-200 bg-[linear-gradient(135deg,#ecfeff,#eff6ff)] px-4 py-4 text-sm font-semibold text-slate-800">Start Earning</button>
+              </div>
+              <div className="mt-6 grid gap-4 sm:grid-cols-2">
+                <input className="rounded-2xl border border-slate-200 bg-slate-50 px-4 py-4 outline-none placeholder:text-slate-400" placeholder="First name" />
+                <input className="rounded-2xl border border-slate-200 bg-slate-50 px-4 py-4 outline-none placeholder:text-slate-400" placeholder="Last name" />
+              </div>
+              <div className="mt-4 grid gap-4 sm:grid-cols-2">
+                <input className="rounded-2xl border border-slate-200 bg-slate-50 px-4 py-4 outline-none placeholder:text-slate-400" placeholder="Email address" />
+                <input className="rounded-2xl border border-slate-200 bg-slate-50 px-4 py-4 outline-none placeholder:text-slate-400" placeholder="ZIP code" />
+              </div>
+              <textarea className="mt-4 min-h-[120px] w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-4 outline-none placeholder:text-slate-400" placeholder="Tell us what kind of help or work you're looking for" />
+              <button className="mt-4 w-full rounded-2xl bg-[linear-gradient(135deg,#2563eb,#7c3aed)] px-5 py-4 text-sm font-semibold text-white shadow-xl shadow-blue-100/70 transition hover:scale-[1.01]">
+                Create account
+              </button>
+              <p className="mt-4 text-xs leading-6 text-slate-500">
+                Get matched with trusted local opportunities and services in your area.
+              </p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer className="border-t border-slate-200 bg-white/70 backdrop-blur">
+        <div className="mx-auto flex max-w-7xl flex-col gap-4 px-6 py-8 text-sm text-slate-500 md:flex-row md:items-center md:justify-between lg:px-8">
+          <p>© 2026 SideQuest. Connecting local families and teen workers.</p>
+          <div className="flex gap-6">
+            <a href="#" className="transition hover:text-slate-900">Privacy</a>
+            <a href="#" className="transition hover:text-slate-900">Terms</a>
+            <a href="#waitlist" className="transition hover:text-slate-900">Contact</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  );
+}
